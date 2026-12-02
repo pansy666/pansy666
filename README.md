@@ -1,16 +1,16 @@
-## Hi there 👋
+# pansy666
 
-<!--
-**pansy666/pansy666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里汇总我的公开项目，方便查看源码和在线演示。
 
-Here are some ideas to get you started:
+## AI 与财报分析
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 研页 · 财报对照台
+
+面向需要快速读财报的学生和研究员。支持按 A 股公司名称或代码查找公告，也可批量上传 PDF。勾选多份财报后，可以围绕同一个问题提问，并打开回答引用的原文页。
+
+| 入口 | 用途 |
+| --- | --- |
+| [在线演示](https://pansy666.github.io/financial-report-lens/) | 查找财报、查看原文和体验跨报告问答 |
+| [项目源码](https://github.com/pansy666/financial-report-lens) | 查看 PDF 解析、证据检索和网页实现 |
+
+**技术栈**　Python · Pyodide · JavaScript · DeepSeek API
