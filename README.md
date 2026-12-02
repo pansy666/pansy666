@@ -14,3 +14,16 @@
 | [项目源码](https://github.com/pansy666/financial-report-lens) | 查看 PDF 解析、证据检索和网页实现 |
 
 **技术栈**　Python · Pyodide · JavaScript · DeepSeek API
+
+## 个人效率与学习管理
+
+### 小樊的个人工作台
+
+在本地管理课程、作业、截止日期和学习计划。首页汇总待办，方便查看当天安排。
+
+| 入口 | 用途 |
+| --- | --- |
+| [项目源码](https://github.com/pansy666/xiaofan-workbench) | 查看工作台实现与测试 |
+| [运行说明](https://github.com/pansy666/xiaofan-workbench/blob/main/使用说明.md) | 查看本地启动和备份步骤 |
+
+**技术栈**　Node.js · JavaScript · JSON 本地存储
